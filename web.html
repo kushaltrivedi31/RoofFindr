@@ -1,142 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=neon|outline|emboss|shadow-multiple">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-    <link rel  ="stylesheet" href="background.css">
+    <title>RoofFindr - House Comparison</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Concert+One&display=swap" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
-
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="background.css">
 </head>
 <body>
- <div class ="container1">
-  <div class="house1">
-    <img id="pic1">
-    <input type="text" id="url" placeholder="Enter address URL">
-   
-  </div>
- 
-  <div class="house2">
-    <img id="pic2"src="">
-    <input type="text" id="url2" placeholder="Enter address URL">
-</div>
- </div>
- 
- 
-
-
- <div class="top">
- 
- </div>
- 
- <!--Top Banner with title-->
- <div class="banner">
-    <h1 id = "n"> RoofFindr </h1>
-    <h1 id="name">Compare Houses</h1>
- </div>
- 
- <div class = "button">
-  <div class="compare"></div>
-    <button id="c" class="font-effect-outline">compare</button>
-  </div>
- </div>
- 
- 
- 
- 
- 
- <div id="grid"class="full-grid">
-  <div class="grid-item">
-    <p id="price1"></p>
-  </div>
-   
-  <div class="grid-item">
-    <p id="price"></p>
-  </div>
-  <div class="grid-item">
-    <p id="price2"></p>
-  </div>
-  <div class="grid-item">
-    <p id="sqft1"></p>
-  </div>
-  <div class="grid-item">
-    <p id="sqft"></p>
-  </div>
-  <div class="grid-item">
-    <p id="sqft2"></p>
-  </div>
-  <div class="grid-item">
-    <p id="beds1"></p>
-  </div>
-  <div class="grid-item">
-    <p id="beds"></p>
-  </div>
-  <div class="grid-item">
-    <p id="beds2"></p>
-  </div>
-  <div class="grid-item">
-    <p id="baths1"></p>
-  </div>
-  <div class="grid-item">
-    <p id="baths"></p>
-  </div>
-  <div class="grid-item">
-    <p id="baths2"></p>
-  </div>
-  <div class="grid-item">
-    <p id="schools1"></p>
-</div>
-  <div class="grid-item">
-    <p id="schools"></p>
-  </div>
-  <div class="grid-item">
-    <p id="schools2"></p>
-  </div>
-  <div class="grid-item">
-    <p id="availability1"></p>
-  </div>
-  <div class="grid-item">
-    <p id="availability"></p>
-  </div>
-  <div class="grid-item">
-    <p id="availability2"></p>
-</div>
-  <div class="grid-item">
-    <p id="year1"></p>
-  </div>
-  <div class="grid-item">
-    <p id="year"></p>
-  </div>
-  <div class="grid-item">
-    <p id="year2"></p>
-  </div>
-
-
-
-
- </div>
-
-
-
-
-   
- 
-    <script src = script.js ></script>
-    </body>
+    <div class="bg-shape bg-shape1"></div>
+    <div class="bg-shape bg-shape2"></div>
+    <div class="bg-shape bg-shape3"></div>
+    <div class="bg-shape bg-shape4"></div>
+    <div class="bg-shape bg-shape5"></div>
+    <div class="header" style="font-family: 'Pacifico', cursive; font-size:2.5rem; color:#5a4fcf; letter-spacing:2px; text-shadow:0 2px 8px #e0e7ff;">RoofFindr: Compare Two Houses Instantly</div>
+    <div class="welcome-text">
+        <span class="welcome-title">Welcome to RoofFindr!</span><br>
+        <span class="welcome-desc">Enter two house links below and let us compare their <span style="color:#48b1f3; font-weight:600;">price</span>, <span style="color:#6c63ff; font-weight:600;">size</span>, <span style="color:#48b1f3; font-weight:600;">bedrooms</span>, <span style="color:#6c63ff; font-weight:600;">bathrooms</span>, <span style="color:#48b1f3; font-weight:600;">schools</span>, and more.<br><br>
+        <span class="welcome-tag">Dream big, compare smart, and find your perfect home!</span>
+        </span>
+    </div>
+    <div class="container">
+        <form onsubmit="return false;">
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="url">House 1 URL</label>
+                    <input type="text" id="url" placeholder="Enter first house link...">
+                </div>
+                <div class="input-group">
+                    <label for="url2">House 2 URL</label>
+                    <input type="text" id="url2" placeholder="Enter second house link...">
+                </div>
+            </div>
+            <div style="text-align:center;">
+                <button id="c" type="button">Compare</button>
+            </div>
+        </form>
+        <div id="grid">
+            <div class="card">
+                <img id="pic1" style="visibility:hidden;" alt="House 1 Photo">
+                <h2 id="price1"></h2>
+                <div class="info" id="sqft1"></div>
+                <div class="info" id="beds1"></div>
+                <div class="info" id="baths1"></div>
+                <div class="info" id="schools1"></div>
+                <div class="info" id="availability1"></div>
+                <div class="info" id="year1"></div>
+            </div>
+            <div class="card">
+                <h2 id="price"></h2>
+                <div class="info" id="sqft"></div>
+                <div class="info" id="beds"></div>
+                <div class="info" id="baths"></div>
+                <div class="info" id="schools"></div>
+                <div class="info" id="availability"></div>
+                <div class="info" id="year"></div>
+            </div>
+            <div class="card">
+                <img id="pic2" style="visibility:hidden;" alt="House 2 Photo">
+                <h2 id="price2"></h2>
+                <div class="info" id="sqft2"></div>
+                <div class="info" id="beds2"></div>
+                <div class="info" id="baths2"></div>
+                <div class="info" id="schools2"></div>
+                <div class="info" id="availability2"></div>
+                <div class="info" id="year2"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
 </html>
-
-
-
-
-
-
-
-*
 
